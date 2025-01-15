@@ -1,0 +1,30 @@
+# Keil uVision user-specific GUI & workspace configuration
+*.uvguix.*
+*.uvgui.*
+
+# Build output directories
+Listings/
+Objects/*
+!Objects/*.sct
+
+# Intermediate compilation artifacts
+*.o
+*.d
+*.crf
+*.i
+
+# Linker outputs, binaries, and maps
+*.axf
+*.bin
+*.hex
+*.lnp
+*.dep
+*.map
+*.htm
+*.build_log.htm
+
+# Backup, temporary, and debug log files
+*.bak
+*.~*
+*.tmp
+JLinkLog.txt
